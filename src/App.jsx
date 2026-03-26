@@ -37,22 +37,26 @@ const projects = [
   {
     title: 'HireGrade – AI-Powered Resume Screening & Candidate Ranking System',
     description: 'HireGrade is an AI-driven recruitment platform that automates resume screening and candidate evaluation. It uses Natural Language Processing (NLP) to extract key information from resumes, match candidates against job descriptions, and rank them based on relevance and skills. The system helps recruiters reduce manual effort, improve hiring efficiency, and make data-driven decisions through intelligent scoring and analytics dashboards.',
-    tags: ['JavaScript', 'React.js', 'Node.js', 'Express.js', 'MongoDB', 'NLP', 'Python', 'REST APIs']
+    tags: ['JavaScript', 'React.js', 'Node.js', 'Express.js', 'MongoDB', 'NLP', 'Python', 'REST APIs'],
+    link: 'https://github.com/ChetanMidde/HireGrade'
   },
   {
     title: 'AI Smart Email Classifier – Intelligent Email Sorting & Prioritization System',
     description: 'An AI-powered email classification system that automatically categorizes incoming emails into labels such as spam, important, promotions, and work-related messages. The system leverages machine learning and NLP techniques to analyze email content and prioritize messages based on urgency. It improves productivity by reducing inbox clutter and ensuring critical emails are addressed promptly.',
-    tags: ['JavaScript', 'React.js', 'Node.js', 'Express.js', 'MongoDB', 'Machine Learning', 'NLP', 'Python']
+    tags: ['JavaScript', 'React.js', 'Node.js', 'Express.js', 'MongoDB', 'Machine Learning', 'NLP', 'Python'],
+    link: 'https://github.com/ChetanMidde/AI-Smart-Email-Classifier'
   },
   {
     title: 'SmartCrop – Precision Farming Assistant',
     description: 'SmartCrop is an AI-based agricultural support system designed to assist migrant farmers in making informed farming decisions. It provides crop recommendations based on soil type, weather conditions, and location data. The platform also offers irrigation guidance, seasonal insights, and farming tips, helping farmers increase yield and reduce resource wastage through data-driven agriculture practices.',
-    tags: ['HTML', 'CSS', 'JavaScript', 'MongoDB', 'Python', 'Machine Learning', 'Weather API']
+    tags: ['HTML', 'CSS', 'JavaScript', 'MongoDB', 'Python', 'Machine Learning', 'Weather API'],
+    link: 'https://github.com/ChetanMidde/SmartCrop'
   },
   {
     title: 'SmartNotes – Digital Note Management',
     description: 'SmartNotes is a web-based platform that allows users to upload, manage, and organize digital notes efficiently. It supports PDF handling and includes an OCR feature to convert handwritten notes into editable text and downloadable PDFs. Built using the MERN stack, it integrates tools like Tesseract.js for text extraction and provides a simple, user-friendly interface for seamless note management.',
-    tags: ['HTML', 'CSS', 'JavaScript', 'MongoDB', 'Multer', 'Tesseract.js', 'PDFKit']
+    tags: ['HTML', 'CSS', 'JavaScript', 'MongoDB', 'Multer', 'Tesseract.js', 'PDFKit'],
+    link: 'https://github.com/ChetanMidde/SmartNotes'
   }
 ];
 

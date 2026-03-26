@@ -10,6 +10,9 @@ export default defineConfig({
     }
   },
   root: '.',
+  server: {
+    host: true,
+  },
   build: {
     rollupOptions: {
       input: 'index.html'
