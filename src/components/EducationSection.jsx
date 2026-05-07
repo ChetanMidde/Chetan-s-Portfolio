@@ -82,35 +82,30 @@ export default function EducationSection() {
       // 1. Tech Timeline Draw line
       tl.fromTo(lineRef.current, 
         { scaleY: 0 }, 
-        { scaleY: 1, duration: 1.5, ease: "power3.inOut", transformOrigin: "top center" }
+        { scaleY: 1, duration: 1, ease: "power2.out", transformOrigin: "top center" }
       );
 
-      // 2. Staggered 3D Reveal of cards
+      // 2. Minimalistic Reveal of cards
       tl.fromTo(cards,
         { 
           opacity: 0, 
-          rotationX: -25, 
-          y: 60,
-          scale: 0.95,
-          transformPerspective: 1000
+          y: 30
         },
         { 
           opacity: 1, 
-          rotationX: 0, 
           y: 0,
-          scale: 1,
-          duration: 0.8,
-          stagger: 0.3,
-          ease: "back.out(1.4)"
+          duration: 0.6,
+          stagger: 0.2,
+          ease: "power2.out"
         },
-        "-=1.1"
+        "-=0.5"
       );
 
-      // Pop in dots
+      // Minimal Pop in dots
       tl.fromTo(dots,
         { scale: 0, opacity: 0 },
-        { scale: 1, opacity: 1, duration: 0.4, stagger: 0.3, ease: "back.out(2)" },
-        "-=1.5"
+        { scale: 1, opacity: 1, duration: 0.4, stagger: 0.2, ease: "power2.out" },
+        "-=0.8"
       );
 
     }, sectionRef);
@@ -240,14 +235,14 @@ export default function EducationSection() {
               />
 
               <h3 style={{ marginTop: 0, fontSize: '1.4rem' }}>
-                <ScrambleText text={item.institution} startScramble={hasRevealed} delay={400 + index * 300} />
+                {item.institution}
               </h3>
               <p style={{ margin: '0.8rem 0 0', color: 'var(--muted)', fontSize: '1rem', lineHeight: '1.6' }}>
-                <ScrambleText text={item.degree} startScramble={hasRevealed} delay={400 + index * 300} />
+                {item.degree}
               </p>
               <div style={{ marginTop: '1.2rem' }}>
                  <span className="skill-chip" style={{ color: 'var(--accent)', borderColor: 'rgba(116, 242, 206, 0.3)', background: 'rgba(116, 242, 206, 0.05)' }}>
-                   <ScrambleText text={item.year} startScramble={hasRevealed} delay={400 + index * 300} />
+                   {item.year}
                  </span>
               </div>
             </div>
